@@ -1,0 +1,93 @@
+{
+  "portfolio_name": "Growth Portfolio 2024",
+  "transaction_cost_per_trade": 0.00,
+  "existing_gains_ytd": 12500.00,
+  "existing_losses_ytd": 0.00,
+  "tax_rates": {
+    "short_term": 0.32,
+    "long_term": 0.15,
+    "state": 0.05,
+    "niit": 0.00
+  },
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "shares": 150,
+      "cost_basis_per_share": 192.50,
+      "purchase_date": "2023-11-10",
+      "current_price": 169.30,
+      "note": "Bought near 52-week high, now below cost"
+    },
+    {
+      "symbol": "QQQ",
+      "shares": 80,
+      "cost_basis_per_share": 398.00,
+      "purchase_date": "2024-01-05",
+      "current_price": 370.00,
+      "note": "Nasdaq ETF, bought at start of year"
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 30,
+      "cost_basis_per_share": 875.00,
+      "purchase_date": "2024-03-20",
+      "current_price": 810.00,
+      "note": "Post-split purchase, minor loss"
+    },
+    {
+      "symbol": "TSLA",
+      "shares": 60,
+      "cost_basis_per_share": 245.00,
+      "purchase_date": "2023-09-14",
+      "current_price": 176.00,
+      "note": "Significant loss, but recent purchase in recent_purchases triggers wash sale"
+    },
+    {
+      "symbol": "META",
+      "shares": 40,
+      "cost_basis_per_share": 302.00,
+      "purchase_date": "2023-06-01",
+      "current_price": 490.00,
+      "note": "Long-term gain — NOT a harvesting candidate"
+    },
+    {
+      "symbol": "VEA",
+      "shares": 200,
+      "cost_basis_per_share": 49.80,
+      "purchase_date": "2024-02-14",
+      "current_price": 45.20,
+      "note": "International developed ETF, short-term loss"
+    },
+    {
+      "symbol": "BND",
+      "shares": 500,
+      "cost_basis_per_share": 73.50,
+      "purchase_date": "2022-10-01",
+      "current_price": 72.80,
+      "note": "Bond ETF, long-term small loss"
+    },
+    {
+      "symbol": "SPY",
+      "shares": 100,
+      "cost_basis_per_share": 428.00,
+      "purchase_date": "2024-05-10",
+      "current_price": 445.00,
+      "note": "Slight gain — skip"
+    },
+    {
+      "symbol": "INTC",
+      "shares": 250,
+      "cost_basis_per_share": 38.50,
+      "purchase_date": "2023-08-01",
+      "current_price": 21.00,
+      "note": "Large short-term loss, strong harvest candidate"
+    }
+  ],
+  "recent_purchases": [
+    {
+      "symbol": "TSLA",
+      "date": "2024-12-15",
+      "note": "Bought TSLA 12 days ago — selling now triggers wash-sale"
+    }
+  ]
+}

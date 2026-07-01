@@ -1,0 +1,4 @@
+# All core functionality uses Python stdlib only.
+# No external dependencies required for tlh_engine.py or run_tlh.py.
+# Optional: install these for prettier output or extended functionality.
+# colorama>=0.4.6    # cross-platform ANSI colour support on Windows
